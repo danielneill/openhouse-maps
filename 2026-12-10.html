@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_b67810d8b11f614a7743e2ae18474c59 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_b67810d8b11f614a7743e2ae18474c59" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_b67810d8b11f614a7743e2ae18474c59 = L.map(
+                "map_b67810d8b11f614a7743e2ae18474c59",
+                {
+                    center: [45.426795, -122.681774],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_cdf42ecf6e353a28220c25468af8c757 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_cdf42ecf6e353a28220c25468af8c757.addTo(map_b67810d8b11f614a7743e2ae18474c59);
+        
+    
+            map_b67810d8b11f614a7743e2ae18474c59.fitBounds(
+                [[45.426795, -122.681774], [45.415673, -122.713339], [45.41335, -122.732163], [45.43823, -122.718927], [45.517708, -122.940564], [45.537933, -122.915717]],
+                {"padding": [30, 30]}
+            );
+        
+    
+            var marker_be51ec408d2b9b981739e0235aaaeb2b = L.marker(
+                [45.426795, -122.681774],
+                {
+}
+            ).addTo(map_b67810d8b11f614a7743e2ae18474c59);
+        
+    
+        var popup_dfec782c089c236d13fb8a6869f4e78c = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_83efa94193684ea579d665401eb03757 = $(`<div id="html_83efa94193684ea579d665401eb03757" style="width: 100.0%; height: 100.0%;"><b>[16] 560 Milburn Ct, Lake Oswego</b><br>Open: Sun 13 Dec 12:00PM-3:00PM<br>lot 18,731 sqft · built 1962 · $1,849,500<br>covered patio, deck, firepit, patio, big lot<br><a href="https://www.realtor.com/realestateandhomes-detail/560-Milburn-Ct_Lake-Oswego_OR_97034_M21206-64364" target="_blank">listing</a></div>`)[0];
+                popup_dfec782c089c236d13fb8a6869f4e78c.setContent(html_83efa94193684ea579d665401eb03757);
+            
+        
+
+        marker_be51ec408d2b9b981739e0235aaaeb2b.bindPopup(popup_dfec782c089c236d13fb8a6869f4e78c)
+        ;
+
+        
+    
+    
+            marker_be51ec408d2b9b981739e0235aaaeb2b.bindTooltip(
+                `<div>
+                     [16] 560 Milburn Ct
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_e859775acb640d21272bbed91f785751 = L.marker(
+                [45.415673, -122.713339],
+                {
+}
+            ).addTo(map_b67810d8b11f614a7743e2ae18474c59);
+        
+    
+        var popup_07efa43d941e2f4edcc29386a0457626 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_02d6bce16775259c5386d951258fc25d = $(`<div id="html_02d6bce16775259c5386d951258fc25d" style="width: 100.0%; height: 100.0%;"><b>[8] 15193 Boones Way, Lake Oswego</b><br>Open: Sat 12 Dec 11:00AM-1:00PM<br>lot 10,890 sqft · built 1992 · $1,150,000<br>deck, patio, big lot<br><a href="https://www.realtor.com/realestateandhomes-detail/15193-Boones-Way_Lake-Oswego_OR_97035_M12273-91498" target="_blank">listing</a></div>`)[0];
+                popup_07efa43d941e2f4edcc29386a0457626.setContent(html_02d6bce16775259c5386d951258fc25d);
+            
+        
+
+        marker_e859775acb640d21272bbed91f785751.bindPopup(popup_07efa43d941e2f4edcc29386a0457626)
+        ;
+
+        
+    
+    
+            marker_e859775acb640d21272bbed91f785751.bindTooltip(
+                `<div>
+                     [8] 15193 Boones Way
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_c4858dc4c295af5d908c7b85224e33bb = L.marker(
+                [45.41335, -122.732163],
+                {
+}
+            ).addTo(map_b67810d8b11f614a7743e2ae18474c59);
+        
+    
+        var popup_2877ef2355272565f7b8d0b4aad3f301 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_668a0762d7b61a6730c2b95f6b3381f8 = $(`<div id="html_668a0762d7b61a6730c2b95f6b3381f8" style="width: 100.0%; height: 100.0%;"><b>[7] 5363 Greystoke Dr, Lake Oswego</b><br>Open: Sat 12 Dec 12:00PM-3:00PM; Sun 13 Dec 12:00PM-3:00PM<br>lot 7,667 sqft · built 1992 · $724,400<br>hot tub, patio, big lot<br><a href="https://www.realtor.com/realestateandhomes-detail/5363-Greystoke-Dr_Lake-Oswego_OR_97035_M17354-00827" target="_blank">listing</a></div>`)[0];
+                popup_2877ef2355272565f7b8d0b4aad3f301.setContent(html_668a0762d7b61a6730c2b95f6b3381f8);
+            
+        
+
+        marker_c4858dc4c295af5d908c7b85224e33bb.bindPopup(popup_2877ef2355272565f7b8d0b4aad3f301)
+        ;
+
+        
+    
+    
+            marker_c4858dc4c295af5d908c7b85224e33bb.bindTooltip(
+                `<div>
+                     [7] 5363 Greystoke Dr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_78b7eb2b2b0104c085e7848fd1c2a448 = L.marker(
+                [45.43823, -122.718927],
+                {
+}
+            ).addTo(map_b67810d8b11f614a7743e2ae18474c59);
+        
+    
+        var popup_c30042ea68770d7658afd0e3d087e03d = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_96dde4922c8e0ec11f10e5345c9c1488 = $(`<div id="html_96dde4922c8e0ec11f10e5345c9c1488" style="width: 100.0%; height: 100.0%;"><b>[6] 17 Hidalgo St, Lake Oswego</b><br>Open: Sun 13 Dec 2:00PM-4:00PM<br>lot 13,939 sqft · built 1991 · $788,000<br>deck, big lot<br><a href="https://www.realtor.com/realestateandhomes-detail/17-Hidalgo-St_Lake-Oswego_OR_97035_M21813-24972" target="_blank">listing</a></div>`)[0];
+                popup_c30042ea68770d7658afd0e3d087e03d.setContent(html_96dde4922c8e0ec11f10e5345c9c1488);
+            
+        
+
+        marker_78b7eb2b2b0104c085e7848fd1c2a448.bindPopup(popup_c30042ea68770d7658afd0e3d087e03d)
+        ;
+
+        
+    
+    
+            marker_78b7eb2b2b0104c085e7848fd1c2a448.bindTooltip(
+                `<div>
+                     [6] 17 Hidalgo St
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_43e92ef585dce9d04aabf0a0f0ac4101 = L.marker(
+                [45.517708, -122.940564],
+                {
+}
+            ).addTo(map_b67810d8b11f614a7743e2ae18474c59);
+        
+    
+        var popup_feb30565cfc6f53b67abefa9654905d3 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_d789597ef490916a52ab1294544b258d = $(`<div id="html_d789597ef490916a52ab1294544b258d" style="width: 100.0%; height: 100.0%;"><b>[4] 376 SE 40th Ave, Hillsboro</b><br>Open: Sun 13 Dec 12:00PM-2:00PM<br>lot 6,098 sqft · built 1994 · $549,000<br>patio, fenced yard, porch<br><a href="https://www.realtor.com/realestateandhomes-detail/376-SE-40th-Ave_Hillsboro_OR_97123_M25822-37758" target="_blank">listing</a></div>`)[0];
+                popup_feb30565cfc6f53b67abefa9654905d3.setContent(html_d789597ef490916a52ab1294544b258d);
+            
+        
+
+        marker_43e92ef585dce9d04aabf0a0f0ac4101.bindPopup(popup_feb30565cfc6f53b67abefa9654905d3)
+        ;
+
+        
+    
+    
+            marker_43e92ef585dce9d04aabf0a0f0ac4101.bindTooltip(
+                `<div>
+                     [4] 376 SE 40th Ave
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_1a688d71a7523ea53880f71833f2f732 = L.marker(
+                [45.537933, -122.915717],
+                {
+}
+            ).addTo(map_b67810d8b11f614a7743e2ae18474c59);
+        
+    
+        var popup_e40265af9ca57172dc30d2dfa69f466c = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_079c65f5ed284250d0cedfa2cb6fc811 = $(`<div id="html_079c65f5ed284250d0cedfa2cb6fc811" style="width: 100.0%; height: 100.0%;"><b>[4] 6293 NE Copper Beech Dr, Hillsboro</b><br>Open: Sun 13 Dec 12:00PM-2:00PM<br>lot 3,485 sqft · built 1998 · $675,000<br>hot tub, fenced yard<br><a href="https://www.realtor.com/realestateandhomes-detail/6293-NE-Copper-Beech-Dr_Hillsboro_OR_97124_M13632-34663" target="_blank">listing</a></div>`)[0];
+                popup_e40265af9ca57172dc30d2dfa69f466c.setContent(html_079c65f5ed284250d0cedfa2cb6fc811);
+            
+        
+
+        marker_1a688d71a7523ea53880f71833f2f732.bindPopup(popup_e40265af9ca57172dc30d2dfa69f466c)
+        ;
+
+        
+    
+    
+            marker_1a688d71a7523ea53880f71833f2f732.bindTooltip(
+                `<div>
+                     [4] 6293 NE Copper Beech Dr
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
